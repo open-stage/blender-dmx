@@ -8,17 +8,18 @@ msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
 "POT-Creation-Date: 2026-04-25 17:21+0200\n"
-"PO-Revision-Date: 2025-09-08 22:01+0000\n"
-"Last-Translator: Alex Nadzharov <anadjarov@gmail.com>\n"
+"PO-Revision-Date: 2026-11-16 23:51+0000\n"
+"Last-Translator: Roman Serov <cgtalium@yandex.com>\n"
 "Language: ru_RU\n"
-"Language-Team: Russian "
-"<https://hosted.weblate.org/projects/blenderdmx/main/ru/>\n"
+"Language-Team: Russian <https://hosted.weblate.org/projects/blenderdmx/main/"
+"ru/>\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.18.0\n"
+"X-Generator: Weblate 2026.12.dev0\n"
 
 msgid "File doesn't exist"
 msgstr "Файл не существует"
@@ -46,6 +47,8 @@ msgstr "Планшет"
 
 msgid "Display DMX Footprint. Exclamation mark (!) is indicating overlap."
 msgstr ""
+"Отобразить область действия DMX. Восклицательный знак (!) указывает на "
+"пересечение областей."
 
 msgid "Physical Properties"
 msgstr "Физические свойства"
@@ -87,6 +90,8 @@ msgid ""
 "Shows a label with Device name/DMX address/Fixture + ID above the device "
 "in 2D or 3D."
 msgstr ""
+"Показывает над устройством метку, содержащую Имя устройства / Адрес DMX / "
+"Прибор + ID в 2D или 3D."
 
 msgid "Device Label"
 msgstr "Метка устройства"
@@ -100,9 +105,8 @@ msgstr "Название"
 msgid "DMX"
 msgstr "DMX"
 
-#, fuzzy
 msgid "Fixture Name + ID"
-msgstr "Название устройства"
+msgstr "Название устройства + ID"
 
 #, fuzzy
 msgid "3D Fixture Name + ID"
@@ -190,6 +194,8 @@ msgid ""
 "Allows to make beams more (value bigger then 1) or less (value smaller "
 "then 1) bright to quickly test various intensity settings."
 msgstr ""
+"Позволяет сделать лучи ярче (значение больше 1) или тусклее (значение меньше "
+"1) для быстрой проверки разных уровней интенсивности."
 
 msgid "Number of universes"
 msgstr "Количество вселенных"
@@ -203,12 +209,11 @@ msgstr "Элемент списка вселенных"
 msgid "The selected element on the universe list"
 msgstr "Выбранный элемент в списке вселенных"
 
-#, fuzzy
 msgid "Show All Universes"
-msgstr "Вселенные"
+msgstr "Показать все потоки"
 
 msgid "Show every allocated universe instead of only used ones"
-msgstr ""
+msgstr "Показывать все выделенные потоки, а не только используемые"
 
 msgid "IPv4 Address for ArtNet signal"
 msgstr "Адрес IPv4 для сигнала ArtNet"
@@ -380,23 +385,23 @@ msgstr "Наклон, поворот"
 msgid "Custom Cutoff Distance"
 msgstr "Настраиваемое расстояние отсечки"
 
-#, fuzzy
 msgid ""
 "Distance at which the influence of the light will be set to 0. Value "
 "bigger then 23 will break gobo rendering in Eevee Next. Select desired "
 "fixtures and press the button to apply the value."
 msgstr ""
-"Расстояние, на котором влияние света будет установлено на 0. Значение "
-"больше 23 нарушит рендеринг гобо в Eevee Next."
+"Расстояние, на котором влияние света станет равным 0. Значение больше 23 "
+"нарушит рендеринг гобо в Eevee Next. Выберите нужные приборы и нажмите "
+"кнопку для применения значения."
 
 msgid "Use Fixtures Physical Properties"
 msgstr "Использовать физические свойства приборов"
 
 msgid "Use High Quality Models"
-msgstr ""
+msgstr "Использовать модели высокого качества"
 
 msgid "Use high quality mesh files if present"
-msgstr ""
+msgstr "Использовать mesh‑файлы высокого качества, если они есть"
 
 msgid "DMX Universe"
 msgstr "Вселенная DMX"
@@ -447,29 +452,23 @@ msgstr "Импортировать точки фокусировки в каче
 msgid "Create Targets from MVR Focus Points"
 msgstr "Создать цели из точек фокусировки MVR"
 
-#, fuzzy
 msgid "Import Fixtures"
-msgstr "Приспособления"
+msgstr "Импорт приборов"
 
-#, fuzzy
 msgid "Import Trusses"
-msgstr "Импорты"
+msgstr "Импорт ферм"
 
-#, fuzzy
 msgid "Import Scene Objects"
-msgstr "Импорт сцены MVR"
+msgstr "Импорт объектов сцены"
 
-#, fuzzy
 msgid "Import Projectors"
-msgstr "Импорт данных проекта"
+msgstr "Импорт прожекторов"
 
-#, fuzzy
 msgid "Import Video Screens"
-msgstr "Импорт сцены MVR"
+msgstr "Импорт видеоэкранов"
 
-#, fuzzy
 msgid "Import Supports"
-msgstr "Импортировать коммит"
+msgstr "Импорт опор"
 
 msgid "Use GDTF High Quality Models"
 msgstr ""
@@ -478,17 +477,16 @@ msgstr ""
 msgid "Export Targets as MVR Focus Points"
 msgstr "Создать цели из точек фокусировки MVR"
 
-#, fuzzy
 msgid "Export only selected fixtures"
-msgstr "Установить на выбранных приборах"
+msgstr "Экспорт только выбранных приборов"
 
-#, fuzzy
 msgid "Export only selected fixtures (does not filter non-fixture objects)"
-msgstr "Только ключевые кадры выбранных приборов (не для автокеинга)"
+msgstr ""
+"Экспорт только выбранных приборов (не фильтрует объекты, не являющиеся "
+"приборами)"
 
-#, fuzzy
 msgid "Export fixtures only"
-msgstr "Приспособления"
+msgstr "Экспорт только приборов"
 
 msgid "Export fixtures only (skip all non-fixture objects)"
 msgstr ""
@@ -512,11 +510,9 @@ msgstr "Порт цели PSN"
 msgid "File UUID"
 msgstr "ID прибора"
 
-#, fuzzy
 msgid "Comment"
-msgstr "Блокировать движение"
+msgstr "Комментарий"
 
-#, fuzzy
 msgid "File Name"
 msgstr "Имя файла"
 
@@ -524,9 +520,8 @@ msgstr "Имя файла"
 msgid "Station UUID"
 msgstr "ID ревизии"
 
-#, fuzzy
 msgid "File Size"
-msgstr "Файлы"
+msgstr "Размер файла"
 
 msgid "Time of info"
 msgstr "Время инфо"
@@ -541,13 +536,11 @@ msgstr "Подписан на"
 msgid "We requested latest file without UUID"
 msgstr "Запросить последнюю версию"
 
-#, fuzzy
 msgid "IP Address"
-msgstr "Адрес"
+msgstr "IP Адрес"
 
-#, fuzzy
 msgid "Port"
-msgstr "Импорт"
+msgstr "Порт"
 
 msgid "Connected"
 msgstr "Соединен"
@@ -575,9 +568,8 @@ msgstr "Импортировать коммит"
 msgid "Icon ID"
 msgstr "ID ревизии"
 
-#, fuzzy
 msgid "New Group:"
-msgstr "Группы"
+msgstr "Новая Группа:"
 
 #, fuzzy
 msgid "MVR-xchange Clients"
@@ -601,9 +593,8 @@ msgstr "Адрес IPv4 для сигнала PSN"
 msgid "The network card/interface for MVR-xchange"
 msgstr "Сетевая карта/интерфейс для прослушивания данных PSN"
 
-#, fuzzy
 msgid "Group"
-msgstr "Группы"
+msgstr "Группа"
 
 msgid "Classes"
 msgstr "Классы"
@@ -670,13 +661,11 @@ msgstr "Режим DMX"
 msgid "Advanced edit"
 msgstr "Расширенное редактирование"
 
-#, fuzzy
 msgid "Modify DMX address"
-msgstr "Адрес DMX"
+msgstr "Изменить адрес DMX"
 
-#, fuzzy
 msgid "Modify Fixture ID"
-msgstr "ID прибора"
+msgstr "Изменить ID прибора"
 
 msgid "GDTF Profile"
 msgstr "Профиль GDTF"
@@ -956,7 +945,7 @@ msgid "Playmode"
 msgstr "Режим"
 
 msgid "Recording"
-msgstr ""
+msgstr "Запись"
 
 #, fuzzy
 msgid "Color Wheel1"
@@ -1311,7 +1300,7 @@ msgid "Mode name"
 msgstr "Название режима"
 
 msgid "DMX Footprint"
-msgstr "DMX Footprint"
+msgstr "Область действия DMX"
 
 msgid "Fixture name"
 msgstr "Название устройства"
@@ -1428,9 +1417,8 @@ msgstr "Запросить последнюю версию"
 msgid "Sends the Request message"
 msgstr "Отправляет сообщение Request"
 
-#, fuzzy
 msgid "Import commit into active scene"
-msgstr "Импорт сцены MVR"
+msgstr "Импортировать коммит в активную сцену"
 
 msgid "Import commit"
 msgstr "Импортировать коммит"
@@ -1461,9 +1449,8 @@ msgstr "Удалить общий коммит"
 msgid "Enable Group: {group}"
 msgstr ""
 
-#, fuzzy
 msgid "New group:"
-msgstr "Группы"
+msgstr "Новая группа:"
 
 #, fuzzy
 msgid "Share current version"
@@ -1553,22 +1540,20 @@ msgstr "sACN установлен для {} вселенной(й)"
 msgid "DMX > Universe Menu"
 msgstr "DMX > Меню вселенной"
 
-#, fuzzy
 msgid "Add Universe"
-msgstr "Вселенная DMX"
+msgstr "Добавить поток"
 
 msgid "Allocate and select a specific DMX universe"
-msgstr ""
+msgstr "Выделить и выбрать конкретный поток DMX"
 
-#, fuzzy
 msgid "Universe ID"
-msgstr "Вселенная"
+msgstr "ID потока"
 
 msgid "Universe number to create or select"
-msgstr ""
+msgstr "Номер потока для создания или выбора"
 
 msgid "Input"
-msgstr ""
+msgstr "Ввод"
 
 #, fuzzy
 msgid "Input source of the universe"
@@ -1583,7 +1568,7 @@ msgstr "Вселенные"
 
 #, python-brace-format
 msgid "Visible: {} / Allocated: {}"
-msgstr ""
+msgstr "Видимые: {} / Выделенные: {}"
 
 #~ msgid "Connect to a selected station"
 #~ msgstr "Подключение к выбранной станции"
@@ -1614,4 +1599,3 @@ msgstr ""
 
 #~ msgid "Fixture named {} already exists"
 #~ msgstr "Прибор с именем {} уже существует"
-
