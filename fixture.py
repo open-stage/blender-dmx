@@ -2090,7 +2090,7 @@ class DMX_Fixture(PropertyGroup):
             for emitter_material in self.emitter_materials:
                 if geometry is not None:
                     if geometry in emitter_material.name or any(
-                        g in geometry
+                        g == geometry
                         for g in emitter_material.get("parent_geometries", [])
                     ):
                         DMX_Log.log.info(("matched emitter", geometry))
@@ -2137,7 +2137,7 @@ class DMX_Fixture(PropertyGroup):
 
                 if geometry is not None:
                     if geometry in light.object.data.name or any(
-                        g in geometry
+                        g == geometry
                         for g in light.object.data.get("parent_geometries", [])
                     ):
                         DMX_Log.log.info("matched emitter")
@@ -2212,7 +2212,7 @@ class DMX_Fixture(PropertyGroup):
                 )
                 if geometry is not None:
                     if geometry in emitter_material.name or any(
-                        g in geometry
+                        g == geometry
                         for g in emitter_material.get("parent_geometries", [])
                     ):
                         DMX_Log.log.info("matched emitter")
@@ -2235,7 +2235,7 @@ class DMX_Fixture(PropertyGroup):
                         ("light:", light.object.data.name, "geometry:", geometry, rgb)
                     )
                     if geometry in light.object.data.name or any(
-                        g in geometry
+                        g == geometry
                         for g in light.object.data.get("parent_geometries", [])
                     ):
                         DMX_Log.log.info("matched light")
