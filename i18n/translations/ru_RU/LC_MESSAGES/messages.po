@@ -8,8 +8,9 @@ msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
 "POT-Creation-Date: 2026-04-25 17:21+0200\n"
-"PO-Revision-Date: 2026-11-16 23:51+0000\n"
-"Last-Translator: Roman Serov <cgtalium@yandex.com>\n"
+"PO-Revision-Date: 2026-12-09 11:51+0000\n"
+"Last-Translator: Stepan Krevskiy "
+"<eresstepan@users.noreply.hosted.weblate.org>\n"
 "Language: ru_RU\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/blenderdmx/main/"
 "ru/>\n"
@@ -19,7 +20,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.18.0\n"
-"X-Generator: Weblate 2026.12.dev0\n"
+"X-Generator: Weblate 2026.12.2.dev0\n"
 
 msgid "File doesn't exist"
 msgstr "Файл не существует"
@@ -471,7 +472,7 @@ msgid "Import Supports"
 msgstr "Импорт опор"
 
 msgid "Use GDTF High Quality Models"
-msgstr ""
+msgstr "Использовать GDTF High Quality Models"
 
 #, fuzzy
 msgid "Export Targets as MVR Focus Points"
@@ -490,6 +491,8 @@ msgstr "Экспорт только приборов"
 
 msgid "Export fixtures only (skip all non-fixture objects)"
 msgstr ""
+"Экспортировать только приборы света (пропустить все объекты, не являющиеся "
+"осветительными приборами)"
 
 msgid "Enable PSN Input"
 msgstr "Включить вход PSN"
@@ -826,7 +829,7 @@ msgid "Do Not Use Fixtures Physical Properties"
 msgstr "Не использовать физические свойства приборов"
 
 msgid "Do not use Fixtures Channel Functions"
-msgstr ""
+msgstr "Не использовать функции канала приборов"
 
 msgid "Deselect All"
 msgstr "Снять выделение со всех"
@@ -1447,7 +1450,7 @@ msgstr "Удалить общий коммит"
 
 #, python-brace-format
 msgid "Enable Group: {group}"
-msgstr ""
+msgstr "Включить группу: {group}"
 
 msgid "New group:"
 msgstr "Новая группа:"
