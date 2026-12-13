@@ -2084,6 +2084,7 @@ class DMX_Fixture(PropertyGroup):
 
         dimmer = dimmer * round(shutter)  # get a discreet value from channel function
         dmx = bpy.context.scene.dmx
+        emitter_dimmer = dimmer * dmx.beam_intensity_multiplier
         if geometry is not None:
             geometry = geometry.replace(" ", "_")
         try:
@@ -2101,9 +2102,9 @@ class DMX_Fixture(PropertyGroup):
                         strength_input.driver_remove("default_value")
                         if strobe is not None:
                             driver = strength_input.driver_add("default_value").driver
-                            driver.expression = f"(1 if (frame % ({bpy.context.scene.render.fps} / {strobe})) < 1 else 0) * {dimmer}"
+                            driver.expression = f"(1 if (frame % ({bpy.context.scene.render.fps} / {strobe})) < 1 else 0) * {emitter_dimmer}"
                         else:
-                            strength_input.default_value = dimmer
+                            strength_input.default_value = emitter_dimmer
 
                 else:
                     strength_input = emitter_material.material.node_tree.nodes[
@@ -2112,9 +2113,9 @@ class DMX_Fixture(PropertyGroup):
                     strength_input.driver_remove("default_value")
                     if strobe is not None:
                         driver = strength_input.driver_add("default_value").driver
-                        driver.expression = f"(1 if (frame % ({bpy.context.scene.render.fps} / {strobe})) < 1 else 0) * {dimmer}"
+                        driver.expression = f"(1 if (frame % ({bpy.context.scene.render.fps} / {strobe})) < 1 else 0) * {emitter_dimmer}"
                     else:
-                        strength_input.default_value = dimmer
+                        strength_input.default_value = emitter_dimmer
 
                 if current_frame and self.dmx_cache_dirty:
                     emitter_material.material.node_tree.nodes[1].inputs[
